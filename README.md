@@ -1,16 +1,31 @@
-## Hi there 👋
+<p align="right">
+  <a href="#english">🇺🇸 English</a> | <a href="#portugues">🇧🇷 Português</a>
+</p>
 
-<!--
-**eduardosiqueirahaupt/eduardosiqueirahaupt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi 👋 <a id="english"></a>
 
-Here are some ideas to get you started:
+Welcome to my GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Feel free to look around my projects to get a sense of how I work and the kind of things I build.  
+You’ll find mostly **.NET (C#)** on the backend and **React** on the frontend, with a focus on clean, straightforward code.
+
+This is a mix of side projects, experiments, and ongoing work.
+
+📫 **Get in touch:**  
+- Email: [duduhaupt@gmail.com](mailto:duduhaupt@gmail.com)  
+- LinkedIn: [eduardo-siqueira-haupt](https://www.linkedin.com/in/eduardo-siqueira-haupt-4a1954180/)
+
+---
+
+## Olá 👋 <a id="portugues"></a>
+
+Bem-vindo ao meu GitHub.
+
+Fique à vontade para explorar meus projetos e ter uma ideia de como eu trabalho e do tipo de coisa que eu construo.  
+A maior parte do código aqui é em **.NET (C#)** no backend e **React** no frontend, sempre buscando código limpo e direto.
+
+Aqui você vai encontrar projetos paralelos, experimentos e trabalhos em andamento.
+
+📫 **Contato:**  
+- Email: [duduhaupt@gmail.com](mailto:duduhaupt@gmail.com)  
+- LinkedIn: [eduardo-siqueira-haupt](https://www.linkedin.com/in/eduardo-siqueira-haupt-4a1954180/)
